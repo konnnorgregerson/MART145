@@ -1,0 +1,13 @@
+body { background-color: #f7f4ed; color: #252525; font-family: Arial, sans-serif; }
+.navbar { margin-bottom: 0; border-radius: 0; background-color: #153c2b; border-color: #153c2b; }
+.navbar-inverse .navbar-brand, .navbar-inverse .navbar-nav > li > a { color: white; }
+.navbar-inverse .navbar-nav > .active > a { background-color: #285641; }
+.jumbotron { background-color: #153c2b; color: white; padding: 55px 15px; }
+.jumbotron h2, .eyebrow { color: #e1ad77; }
+main { padding-top: 15px; padding-bottom: 40px; min-height: 300px; }
+.panel { border-color: #d9d3c7; }
+.panel-default > .panel-heading { background-color: #153c2b; color: white; font-weight: bold; }
+.panel img { width: 100%; margin-bottom: 15px; }
+.btn-primary { background-color: #875022; border-color: #875022; }
+.btn-primary:hover, .btn-primary:focus { background-color: #623817; border-color: #623817; }
+footer { background-color: #153c2b; color: white; padding: 25px; }
