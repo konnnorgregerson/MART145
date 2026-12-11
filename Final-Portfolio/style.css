@@ -1,0 +1,27 @@
+body { background-color: #f7f4ed; color: #252525; font-family: Arial, sans-serif; }
+.navbar { margin-bottom: 0; border-radius: 0; background-color: #153c2b; border-color: #153c2b; }
+.navbar-inverse .navbar-brand, .navbar-inverse .navbar-nav > li > a { color: white; }
+.navbar-inverse .navbar-nav > .active > a { background-color: #285641; }
+.jumbotron { background-color: #153c2b; color: white; padding: 55px 15px; }
+.jumbotron h2, .eyebrow { color: #e1ad77; }
+main { padding-top: 15px; padding-bottom: 40px; min-height: 300px; }
+.panel { border-color: #d9d3c7; }
+.panel-default > .panel-heading { background-color: #153c2b; color: white; font-weight: bold; }
+.panel img { width: 100%; margin-bottom: 15px; }
+.btn-primary { background-color: #875022; border-color: #875022; }
+.btn-primary:hover, .btn-primary:focus { background-color: #623817; border-color: #623817; }
+footer { background-color: #153c2b; color: white; padding: 25px; }
+
+/* Shoe collection slideshow */
+.shoe-gallery { max-width: 720px; margin: 25px auto; background: white; border: 1px solid #d9d3c7; border-radius: 8px; padding: 20px; }
+.shoe-frame { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.shoe-frame img { display: block; max-width: 78%; height: auto; min-width: 0; }
+.gallery-arrow { background: #153c2b; color: white; border: 0; border-radius: 5px; padding: 12px; flex-shrink: 0; }
+.gallery-arrow:hover, .gallery-arrow:focus { background: #875022; }
+.shoe-category { color: #875022; font-weight: bold; text-transform: uppercase; margin-top: 20px; }
+#shoe-count { color: #555; }
+
+.gallery-filters { margin: 20px 0; }
+.gallery-filters button { margin: 4px; }
+.gallery-filters button[aria-pressed="true"] { background: #153c2b; color: white; }
+#play { margin-bottom: 12px; }
